@@ -1,0 +1,1 @@
+// we can access a glogal bvariable inside local using scope resolution operator(::)

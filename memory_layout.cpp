@@ -1,0 +1,6 @@
+// This is the memory layout in the RAM
+// 1. Code Segment: This segment contains the executable code of the program. It is read-only and is shared among all instances of the program.
+// 2. Data Segment: This segment contains global and static variables that are initialized by the programmer. It is read-write and is shared among all instances of the program.
+// 3. BSS Segment: This segment contains global and static variables that are uninitialized by the programmer. It is read-write and is shared among all instances of the program.
+// 4. Heap: This segment is used for dynamic memory allocation. It grows upwards and is managed by the programmer using functions like malloc() and free() in C, or new and delete in C++.
+// 5. Stack: This segment is used for function call management, local variables, and control flow. It grows downwards and is managed automatically by the compiler. Each time a function is called, a new stack frame is created for that function's local variables and return address. When the function returns, its stack frame is destroyed.
